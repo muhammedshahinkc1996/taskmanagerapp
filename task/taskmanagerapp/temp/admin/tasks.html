@@ -1,0 +1,15 @@
+<h2>All Tasks</h2>
+<table>
+  <tr>
+    <th>Title</th><th>Assigned To</th><th>Status</th><th>Report</th><th>Hours</th>
+  </tr>
+  {% for task in tasks %}
+    <tr>
+      <td>{{ task.title }}</td>
+      <td>{{ task.assigned_to }}</td>
+      <td>{{ task.status }}</td>
+      <td>{{ task.completion_report|default:"N/A" }}</td>
+      <td>{{ task.worked_hours|default:"N/A" }}</td>
+    </tr>
+  {% endfor %}
+</table>

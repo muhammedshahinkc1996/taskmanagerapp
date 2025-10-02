@@ -1,0 +1,5 @@
+<h1>Welcome {{ user.username }}</h1>
+{% if user.role == 'superadmin' %}
+  <a href="{% url 'users' %}">Manage Users</a>
+{% endif %}
+<a href="{% url 'tasks' %}">Manage Tasks</a>
